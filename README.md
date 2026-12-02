@@ -1,16 +1,63 @@
-# React + Vite
+<p align="center">
+  <img src="assets/readme/hero.svg" alt="HTC Portal — Hunt the Code Event Briefing &amp; Mission Hub" width="100%" />
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <strong>Tactical event briefing portal for Hunt the Code, built with React 19, Vite 7, and custom circuit-themed CSS.</strong>
+</p>
 
-Currently, two official plugins are available:
+<p align="center">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" /></a>
+  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite-7-646CFF?logo=vite&logoColor=white" alt="Vite 7" />
+  <a href="https://htc-portal.vercel.app/"><img src="https://img.shields.io/badge/Live-Vercel-000000?logo=vercel" alt="Live Site" /></a>
+  <img src="https://img.shields.io/github/last-commit/aswinkj2006/htc-portal" alt="Last Commit" />
+</p>
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## Overview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**HTC Portal** is the landing and mission-briefing web application for the **Hunt the Code** debugging competition (alongside [htc_ide](https://github.com/aswinkj2006/htc_ide) and [riddle_generator](https://github.com/aswinkj2006/riddle_generator)). It presents competition intelligence, engagement rules, mission flow, and a hidden-phase reveal over an animated circuit backdrop.
 
-## Expanding the ESLint configuration
+> **Live Site:** [htc-portal.vercel.app](https://htc-portal.vercel.app/)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Features
+
+- **Modular Briefing Sections**: `CommandHeader`, `TacticalIntel`, `EngagementRules`, `MissionFlow`, and `HiddenPhase`.
+- **Circuit Backdrop (`CircuitBackground.jsx`)**: Custom CSS-animated circuit board background.
+- **Fast Vite Build**: React 19 + Lucide React icons with zero heavy UI dependencies.
+
+## Getting Started
+
+```bash
+git clone https://github.com/aswinkj2006/htc-portal.git
+cd htc-portal
+npm install
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+```text
+├── assets/readme/       # README hero SVG
+├── src/
+│   ├── components/      # CommandHeader, TacticalIntel, EngagementRules, MissionFlow, HiddenPhase, CircuitBackground
+│   ├── App.jsx          # Main portal layout
+│   └── main.jsx         # React entry point
+└── package.json         # Dependencies & Vite scripts
+```
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
+## Author
+
+**Aswin K J** — [@aswinkj2006](https://github.com/aswinkj2006)
